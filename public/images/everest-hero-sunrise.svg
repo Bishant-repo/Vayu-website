@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#0B1622" />
+      <stop offset="42%" stop-color="#132A3A" />
+      <stop offset="76%" stop-color="#214E5C" />
+      <stop offset="100%" stop-color="#D99B52" stop-opacity="0.72" />
+    </linearGradient>
+    <radialGradient id="sunriseGlow" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F7C97E" stop-opacity="0.58" />
+      <stop offset="38%" stop-color="#E6A44E" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#102534" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="farRange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#254C5C" />
+      <stop offset="100%" stop-color="#122634" />
+    </linearGradient>
+    <linearGradient id="everestShadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#163244" />
+      <stop offset="55%" stop-color="#0E202E" />
+      <stop offset="100%" stop-color="#0A1520" />
+    </linearGradient>
+    <linearGradient id="everestSunlit" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#FFF5DF" />
+      <stop offset="38%" stop-color="#F6CE8B" />
+      <stop offset="78%" stop-color="#C88D56" />
+      <stop offset="100%" stop-color="#2C5E69" />
+    </linearGradient>
+    <linearGradient id="nuptseSun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7DFB3" />
+      <stop offset="55%" stop-color="#87AEB8" />
+      <stop offset="100%" stop-color="#1B3C4B" />
+    </linearGradient>
+    <linearGradient id="windPlume" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF8EA" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#E8F4F5" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#D9F36A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="mistBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1B26" stop-opacity="0" />
+      <stop offset="68%" stop-color="#0D1B26" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0D1B26" stop-opacity="0.98" />
+    </linearGradient>
+    <filter id="softBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+  </defs>
+
+  <!-- Alpine Dawn Sky -->
+  <rect width="1600" height="900" fill="url(#sky)" />
+  <rect width="1600" height="900" fill="url(#sunriseGlow)" />
+
+  <!-- Subtle High-Altitude Stars -->
+  <g fill="#F6F8F7" opacity="0.45">
+    <circle cx="148" cy="112" r="1.4" />
+    <circle cx="290" cy="84" r="1.1" />
+    <circle cx="468" cy="142" r="1.5" />
+    <circle cx="624" cy="76" r="1.2" />
+    <circle cx="842" cy="96" r="1.4" />
+    <circle cx="1180" cy="70" r="1.2" />
+    <circle cx="1396" cy="118" r="1.5" />
+    <circle cx="215" cy="196" r="1" />
+  </g>
+
+  <!-- Distant Himalayan Horizon Range -->
+  <path d="M0 640 L150 515 L295 570 L455 445 L605 535 L780 410 L945 485 L1120 355 L1285 450 L1440 385 L1600 475 L1600 900 L0 900 Z" fill="url(#farRange)" opacity="0.7" />
+
+  <!-- Dramatic Everest Wind Plume (Vayu / Wind streaming from Summit) -->
+  <g filter="url(#softBlur)">
+    <path d="M978 212 C1065 186, 1185 170, 1340 184 C1435 193, 1520 178, 1615 162 L1615 215 C1485 224, 1360 226, 1230 220 C1120 215, 1040 226, 978 232 Z" fill="url(#windPlume)" opacity="0.72" />
+    <path d="M976 220 C1080 206, 1215 206, 1390 225 C1475 234, 1545 228, 1610 218 L1610 248 C1480 256, 1320 246, 1175 236 C1085 230, 1020 236, 976 238 Z" fill="url(#windPlume)" opacity="0.45" />
+  </g>
+
+  <!-- Mount Everest (Sagarmatha) Main Pyramid Massif -->
+  <!-- Left / West Shoulder & Shadow Face -->
+  <path d="M410 890 L690 520 L805 425 L905 280 L978 212 L1035 455 L925 655 L860 890 Z" fill="url(#everestShadow)" />
+  <!-- Sunlit East / Summit Ridge Face -->
+  <path d="M978 212 L1065 292 L1190 422 L1345 552 L1540 740 L1600 890 L860 890 L942 615 L1018 430 Z" fill="url(#everestSunlit)" />
+  <!-- Crisp Alpine Snow Facets & Ridges on Everest -->
+  <path d="M978 212 L942 350 L988 455 L925 610 L1022 448 L1042 325 Z" fill="#1C3F52" opacity="0.7" />
+  <path d="M978 212 L1052 315 L1128 418 L1215 505 L1115 475 L1038 380 Z" fill="#FFF7E5" opacity="0.72" />
+  <path d="M905 280 L838 388 L886 432 L940 352 Z" fill="#467B88" opacity="0.32" />
+  <path d="M1065 292 L1178 438 L1288 565 L1215 555 L1124 452 Z" fill="#FDE6B8" opacity="0.45" />
+
+  <!-- Secondary Foreground Ridge (Nuptse / Khumbu Shoulder Left) -->
+  <path d="M-20 900 L145 565 L268 470 L395 575 L540 485 L685 620 L845 775 L965 900 Z" fill="#102433" />
+  <path d="M268 470 L358 558 L412 635 L304 615 L252 548 Z" fill="url(#nuptseSun)" opacity="0.65" />
+  <path d="M540 485 L640 595 L722 695 L615 652 L534 562 Z" fill="url(#nuptseSun)" opacity="0.58" />
+
+  <!-- Foreground Right Ridge Silhouette -->
+  <path d="M1080 900 L1265 655 L1410 560 L1620 675 L1620 900 Z" fill="#0B1924" />
+  <path d="M1410 560 L1510 645 L1600 725 L1462 678 L1388 618 Z" fill="#F2C887" opacity="0.34" />
+
+  <!-- Floating Alpine Cloud Mist Layers -->
+  <g filter="url(#softBlur)" opacity="0.42">
+    <ellipse cx="380" cy="705" rx="340" ry="44" fill="#9BC3CA" />
+    <ellipse cx="1140" cy="745" rx="420" ry="52" fill="#E6C9A2" />
+    <ellipse cx="760" cy="790" rx="480" ry="55" fill="#70A3AD" />
+  </g>
+
+  <!-- Subtle Bottom Vignette for Crisp Typography Contrast -->
+  <rect width="1600" height="900" fill="url(#mistBottom)" />
+</svg>

@@ -12,31 +12,38 @@ export function FaqAccordion({ faqs, prefix = 'faq' }: FaqAccordionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <div className="hairline-t">
+    <div className="space-y-3">
       {faqs.map((item, idx) => {
         const isOpen = openIndex === idx;
         const panelId = `${prefix}-panel-${idx}`;
 
         return (
-          <div key={item.question} className="hairline-b">
+          <div
+            key={item.question}
+            className={`rounded-2xl border transition-colors ${
+              isOpen
+                ? 'bg-white border-vayu-teal/45 shadow-md shadow-navy/5'
+                : 'bg-white/80 border-hairline hover:border-vayu-teal/35'
+            }`}
+          >
             <button
               type="button"
               id={`${prefix}-trigger-${idx}`}
               aria-expanded={isOpen}
               aria-controls={panelId}
               onClick={() => setOpenIndex(isOpen ? null : idx)}
-              className="w-full py-6 flex items-start justify-between gap-6 text-left cursor-pointer group"
+              className="w-full px-6 py-5 flex items-center justify-between gap-5 text-left cursor-pointer group"
             >
-              <div className="flex items-baseline gap-4 sm:gap-6">
-                <span className="font-mono text-xs text-vayu-teal shrink-0">
+              <div className="flex items-center gap-4">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-vayu-teal/12 font-mono text-xs font-semibold text-vayu-teal">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
-                <span className="font-display text-lg sm:text-xl font-medium text-navy group-hover:text-digital-blue transition-colors">
+                <span className="font-display text-base sm:text-lg font-semibold text-navy group-hover:text-vayu-teal transition-colors">
                   {item.question}
                 </span>
               </div>
               <span
-                className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center border transition-colors ${
+                className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-colors ${
                   isOpen
                     ? 'bg-navy text-lime border-navy'
                     : 'border-hairline text-navy group-hover:border-navy'
@@ -53,10 +60,10 @@ export function FaqAccordion({ faqs, prefix = 'faq' }: FaqAccordionProps) {
                   initial={{ height: 0, opacity: 0 }}
                   animate={{ height: 'auto', opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
                   className="overflow-hidden"
                 >
-                  <p className="pb-6 pl-9 sm:pl-11 pr-4 sm:pr-12 text-[15px] sm:text-base leading-relaxed text-muted">
+                  <p className="pb-6 pl-[4.25rem] pr-6 text-sm sm:text-[15px] leading-relaxed text-muted">
                     {item.answer}
                   </p>
                 </motion.div>

@@ -58,6 +58,8 @@ export interface VentureItem {
   keyFeatures: string[];
   audience: string;
   markKey: 'media' | 'plate' | 'heritage' | 'sawari' | 'clothing';
+  image: string;
+  imageAlt: string;
 }
 
 export type WorkCategory =
@@ -83,6 +85,8 @@ export interface WorkShowcaseItem {
   deliverables: string[];
   relatedServiceSlug: string;
   relatedVentureId?: string;
+  image: string;
+  imageAlt: string;
 }
 
 export type InsightCategory =
@@ -114,6 +118,8 @@ export interface InsightArticle {
   takeaways: string[];
   sections: InsightSection[];
   relatedServiceSlugs: string[];
+  image: string;
+  imageAlt: string;
 }
 
 export interface PillarItem {

@@ -29,6 +29,8 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
     ],
     relatedServiceSlug: 'content-creation',
     relatedVentureId: 'vayu-media-network',
+    image: '/images/venture-media.svg',
+    imageAlt: 'VAYU Media Network editorial format and content distribution visual',
   },
   {
     id: 'showcase-nepal-on-a-plate',
@@ -52,6 +54,8 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
     ],
     relatedServiceSlug: 'branding-creative-design',
     relatedVentureId: 'nepal-on-a-plate',
+    image: '/images/venture-plate.svg',
+    imageAlt: 'Nepal on a Plate culinary brand identity and visual discovery illustration',
   },
   {
     id: 'showcase-nepali-sawari-platform',
@@ -75,6 +79,8 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
     ],
     relatedServiceSlug: 'website-development',
     relatedVentureId: 'nepali-sawari',
+    image: '/images/venture-sawari.svg',
+    imageAlt: 'Nepali Sawari electric vehicle comparison platform visual',
   },
   {
     id: 'showcase-nepali-heritage-map',
@@ -98,6 +104,8 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
     ],
     relatedServiceSlug: 'custom-software-development',
     relatedVentureId: 'nepali-heritage',
+    image: '/images/venture-heritage.svg',
+    imageAlt: 'Nepali Heritage interactive cultural map prototype illustration',
   },
   {
     id: 'showcase-growth-funnel-blueprint',
@@ -120,6 +128,8 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
       'WhatsApp & CRM Lead Qualification Flow',
     ],
     relatedServiceSlug: 'digital-marketing',
+    image: '/images/digital-growth.svg',
+    imageAlt: 'Hospitality and retail growth funnel elevation analytics visual',
   },
   {
     id: 'showcase-vayu-clothing-drop',
@@ -143,5 +153,7 @@ export const WORK_SHOWCASES: WorkShowcaseItem[] = [
     ],
     relatedServiceSlug: 'social-media-management',
     relatedVentureId: 'vayu-clothing',
+    image: '/images/venture-clothing.svg',
+    imageAlt: 'VAYU Clothing minimalist alpine apparel launch visual',
   },
 ];

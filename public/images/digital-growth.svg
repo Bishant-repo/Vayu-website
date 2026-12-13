@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F6F6" />
+      <stop offset="100%" stop-color="#DCE7EA" />
+    </linearGradient>
+    <linearGradient id="ridgeFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#267B73" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#267B73" stop-opacity="0.03" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#gbg)" />
+
+  <!-- Soft Elevation Contours -->
+  <path d="M0 530 C160 460, 290 480, 440 370 C570 275, 700 265, 960 150 L960 720 L0 720 Z" fill="url(#ridgeFill)" />
+  <path d="M0 530 C160 460, 290 480, 440 370 C570 275, 700 265, 960 150" stroke="#267B73" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Elevation Milestone Nodes -->
+  <circle cx="230" cy="468" r="10" fill="#102230" stroke="#F6F8F7" stroke-width="4" />
+  <circle cx="440" cy="370" r="12" fill="#267B73" stroke="#F6F8F7" stroke-width="4" />
+  <circle cx="715" cy="250" r="14" fill="#D9F36A" stroke="#102230" stroke-width="4" />
+
+  <!-- Clean Modular Web & Analytics Cards -->
+  <rect x="90" y="95" width="380" height="235" rx="22" fill="#102230" />
+  <rect x="122" y="130" width="90" height="10" rx="5" fill="#D9F36A" />
+  <rect x="122" y="156" width="240" height="14" rx="7" fill="#F6F8F7" />
+  <rect x="122" y="198" width="44" height="90" rx="8" fill="#267B73" />
+  <rect x="182" y="220" width="44" height="68" rx="8" fill="#3B6E8C" />
+  <rect x="242" y="182" width="44" height="106" rx="8" fill="#267B73" />
+  <rect x="302" y="152" width="44" height="136" rx="8" fill="#D9F36A" />
+  <rect x="362" y="192" width="44" height="96" rx="8" fill="#E6A94B" />
+
+  <rect x="520" y="385" width="350" height="220" rx="22" fill="#FFFFFF" stroke="#CAD8DC" stroke-width="2" />
+  <circle cx="578" cy="445" r="24" fill="#EBF4F3" />
+  <circle cx="578" cy="445" r="10" fill="#267B73" />
+  <rect x="618" y="432" width="180" height="12" rx="6" fill="#102230" />
+  <rect x="618" y="454" width="120" height="9" rx="4.5" fill="#7D93A1" />
+  <rect x="554" y="498" width="282" height="12" rx="6" fill="#E8EEF0" />
+  <rect x="554" y="498" width="212" height="12" rx="6" fill="#267B73" />
+  <rect x="554" y="532" width="282" height="12" rx="6" fill="#E8EEF0" />
+  <rect x="554" y="532" width="168" height="12" rx="6" fill="#E6A94B" />
+  <rect x="554" y="566" width="282" height="12" rx="6" fill="#E8EEF0" />
+  <rect x="554" y="566" width="244" height="12" rx="6" fill="#102230" />
+</svg>

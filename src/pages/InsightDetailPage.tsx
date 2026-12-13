@@ -90,10 +90,18 @@ export default function InsightDetailPage() {
         </header>
 
         {/* Article Body */}
-        <div className="bg-canvas py-16 sm:py-20 hairline-b">
+        <div className="bg-canvas py-14 sm:py-18 hairline-b">
           <div className="vayu-container max-w-4xl">
+            <div className="rounded-3xl overflow-hidden border border-hairline mb-10 bg-navy shadow-md">
+              <img
+                src={article.image}
+                alt={article.imageAlt}
+                className="w-full aspect-[16/9] object-cover"
+              />
+            </div>
+
             {/* Key Takeaways Box */}
-            <aside className="border-l-2 border-navy bg-canvas-alt/70 p-6 sm:p-8 mb-12">
+            <aside className="rounded-2xl border-l-4 border-vayu-teal bg-white p-6 sm:p-8 mb-12 shadow-sm">
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-vayu-teal mb-4">
                 Key Takeaways
               </p>

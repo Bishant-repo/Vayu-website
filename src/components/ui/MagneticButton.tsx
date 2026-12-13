@@ -60,7 +60,7 @@ export function MagneticButton({
     rawY.set(0);
   };
 
-  const baseClasses = `group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-medium tracking-[-0.01em] transition-colors duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ${VARIANT_CLASSES[variant]} ${className}`;
+  const baseClasses = `group inline-flex items-center justify-center gap-2.5 whitespace-nowrap rounded-full px-6 py-3.5 text-sm font-display font-semibold tracking-[-0.01em] transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed ${VARIANT_CLASSES[variant]} ${className}`;
 
   const content = (
     <motion.div

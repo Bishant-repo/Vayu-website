@@ -18,19 +18,25 @@ export function SectionHeader({
   action,
 }: SectionHeaderProps) {
   return (
-    <div
-      className={`pb-8 sm:pb-10 mb-10 sm:mb-14 ${
-        dark ? 'hairline-dark-b' : 'hairline-b'
-      }`}
-    >
-      <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-        <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.16em]">
-          <span className={dark ? 'text-lime' : 'text-vayu-teal font-medium'}>{index}</span>
+    <div className="mb-10 sm:mb-14">
+      <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
+        <div className="inline-flex items-center gap-2.5">
           <span
-            aria-hidden="true"
-            className={`h-px w-8 ${dark ? 'bg-canvas/25' : 'bg-navy/25'}`}
-          />
-          <span className={dark ? 'text-canvas/70' : 'text-muted'}>{eyebrow}</span>
+            className={`rounded-full px-3 py-1 font-mono text-[11px] font-medium ${
+              dark
+                ? 'bg-canvas/10 text-lime border border-canvas/15'
+                : 'bg-vayu-teal/12 text-vayu-teal border border-vayu-teal/20'
+            }`}
+          >
+            {index}
+          </span>
+          <span
+            className={`text-sm font-semibold ${
+              dark ? 'text-summit-gold' : 'text-digital-blue'
+            }`}
+          >
+            {eyebrow}
+          </span>
         </div>
         {action && <div>{action}</div>}
       </div>
@@ -43,7 +49,7 @@ export function SectionHeader({
           <div className="lg:col-span-5">
             <p
               className={`text-base sm:text-[17px] leading-relaxed ${
-                dark ? 'text-canvas/72' : 'text-muted'
+                dark ? 'text-canvas/75' : 'text-muted'
               }`}
             >
               {description}

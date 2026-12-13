@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Mountain } from 'lucide-react';
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { LogoMark } from '../components/layout/LogoMark';
@@ -37,21 +37,31 @@ export default function AboutPage() {
         schemas={schemas}
       />
 
-      {/* Editorial Page Header */}
-      <section className="surface-paper pt-12 sm:pt-16 pb-16 sm:pb-24 hairline-b">
-        <div className="vayu-container">
-          <Breadcrumbs items={breadcrumbs} />
+      {/* Everest Alpine Page Header */}
+      <section className="relative overflow-hidden bg-navy text-canvas pt-12 sm:pt-16 pb-16 sm:pb-24">
+        <img
+          src="/images/everest-summit-cta.svg"
+          alt="Himalayan peaks above morning clouds representing VAYU Technology Labs in Nepal"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-45"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B1622]/90 via-[#0E1A24]/75 to-[#0E1A24]/50"
+        />
+        <div className="relative z-10 vayu-container">
+          <Breadcrumbs items={breadcrumbs} dark />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
             <div className="lg:col-span-8">
-              <p className="font-mono text-xs uppercase tracking-[0.16em] text-vayu-teal mb-4">
+              <span className="inline-flex items-center gap-2 rounded-full bg-canvas/10 border border-canvas/20 px-3.5 py-1 text-xs font-semibold text-lime mb-4">
+                <Mountain className="h-3.5 w-3.5 text-summit-gold" />
                 About VAYU Technology Labs
-              </p>
-              <h1 className="display-page text-navy">
+              </span>
+              <h1 className="display-page text-canvas">
                 Creative Velocity Grounded in Intelligent Technology.
               </h1>
             </div>
             <div className="lg:col-span-4">
-              <p className="text-base leading-relaxed text-muted">
+              <p className="text-base leading-relaxed text-canvas/80">
                 We exist to help ambitious businesses in Nepal and internationally build an
                 unmistakable, compounding digital presence—while incubating our own independent
                 Nepali digital ventures.
@@ -62,27 +72,27 @@ export default function AboutPage() {
       </section>
 
       {/* Meaning & Philosophy of VAYU + Official Full Logo Showcase */}
-      <section className="bg-canvas py-20 sm:py-28 hairline-b">
+      <section className="surface-paper py-20 sm:py-24 hairline-b">
         <div className="vayu-container">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <Reveal className="lg:col-span-5">
-              <div className="border border-hairline bg-[#F8F7F3] p-10 sm:p-14 flex flex-col items-center justify-center text-center">
-                <LogoMark variant="full-card" className="border-0 bg-transparent p-0" />
-                <div className="mt-8 pt-6 hairline-t w-full flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+              <div className="alpine-card overflow-hidden bg-[#F8F7F3] p-8 sm:p-12 flex flex-col items-center justify-center text-center">
+                <LogoMark variant="full-card" className="border-0 bg-transparent shadow-none p-0" />
+                <div className="mt-6 pt-5 hairline-t w-full flex items-center justify-between text-xs font-medium text-muted">
                   <span>Official Brand Emblem</span>
-                  <span className="text-vayu-teal">Intelligence in Motion</span>
+                  <span className="text-vayu-teal font-semibold">Intelligence in Motion</span>
                 </div>
               </div>
             </Reveal>
 
             <Reveal delay={0.08} className="lg:col-span-7">
-              <p className="font-mono text-xs uppercase tracking-[0.16em] text-vayu-teal mb-4">
+              <span className="inline-block rounded-full bg-vayu-teal/12 text-vayu-teal text-xs font-semibold px-3 py-1 mb-4">
                 01 · The Name &amp; Philosophy
-              </p>
-              <h2 className="display-section text-navy mb-6">
+              </span>
+              <h2 className="display-section text-navy mb-5">
                 {ABOUT_PHILOSOPHY.meaningHeadline}
               </h2>
-              <div className="space-y-5 text-base sm:text-[17px] leading-relaxed text-navy/80">
+              <div className="space-y-4 text-base sm:text-[17px] leading-relaxed text-navy/80">
                 {ABOUT_PHILOSOPHY.meaningParagraphs.map((para) => (
                   <p key={para}>{para}</p>
                 ))}
@@ -92,78 +102,69 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Company Story & 70/30 Creative + Tech Approach */}
+      {/* Kathmandu Studio Visual + Company Story + Vision/Mission */}
       <section className="surface-navy text-canvas py-20 sm:py-28 hairline-dark-b">
         <div className="vayu-container">
           <SectionHeader
-            index="02 · Story & Model"
+            index="02 · Story"
             eyebrow="How We Are Structured"
             title={ABOUT_PHILOSOPHY.storyHeadline}
             dark
           />
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-canvas/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-7 space-y-5 text-base leading-relaxed text-canvas/82">
+              <div className="rounded-3xl overflow-hidden border border-canvas/15 mb-7">
+                <img
+                  src="/images/studio-kathmandu.svg"
+                  alt="VAYU Technology Labs Kathmandu creative studio with Himalayan peaks view"
+                  className="w-full h-auto object-cover"
+                />
+              </div>
               {ABOUT_PHILOSOPHY.storyParagraphs.map((para) => (
                 <p key={para}>{para}</p>
               ))}
             </div>
 
-            <div className="lg:col-span-5 space-y-6">
-              <div className="border border-canvas/15 bg-navy-elevated/70 p-7">
-                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-lime mb-3">
+            <div className="lg:col-span-5 space-y-5">
+              <div className="rounded-2xl border border-canvas/15 bg-navy-elevated/85 p-7">
+                <span className="inline-block rounded-full bg-lime/15 text-lime text-xs font-semibold px-3 py-1 mb-3">
                   Our Vision
-                </p>
+                </span>
                 <p className="text-sm sm:text-[15px] leading-relaxed text-canvas/85">
                   {ABOUT_PHILOSOPHY.vision}
                 </p>
               </div>
-              <div className="border border-canvas/15 bg-navy-elevated/70 p-7">
-                <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-digital-blue mb-3">
+              <div className="rounded-2xl border border-canvas/15 bg-navy-elevated/85 p-7">
+                <span className="inline-block rounded-full bg-summit-gold/20 text-summit-gold text-xs font-semibold px-3 py-1 mb-3">
                   Our Mission
-                </p>
+                </span>
                 <p className="text-sm sm:text-[15px] leading-relaxed text-canvas/85">
                   {ABOUT_PHILOSOPHY.mission}
                 </p>
               </div>
-            </div>
-          </div>
 
-          {/* 70/30 Strategic Balance Breakdown */}
-          <div className="mt-16 pt-12 hairline-dark-t grid grid-cols-1 md:grid-cols-12 gap-8">
-            <div className="md:col-span-8 border border-lime/35 p-7 sm:p-9">
-              <div className="flex items-center justify-between font-mono text-xs uppercase tracking-[0.14em] mb-4">
-                <span className="text-lime">70–80% Strategic Emphasis</span>
-                <span className="text-canvas/55">Frontline Market Growth</span>
+              {/* 70/30 Balance Summary */}
+              <div className="rounded-2xl border border-vayu-teal/45 bg-vayu-teal/15 p-7">
+                <p className="text-xs font-semibold text-lime mb-2">
+                  Our 70/30 Strategic Balance
+                </p>
+                <p className="text-sm leading-relaxed text-canvas/85 mb-4">
+                  <strong className="text-canvas">70–80% Creative &amp; Growth:</strong> Social
+                  media, short-form content, branding, digital marketing, and lead generation.
+                </p>
+                <p className="text-sm leading-relaxed text-canvas/80">
+                  <strong className="text-canvas">20–30% Technology Edge:</strong> Custom websites,
+                  web software, AI automation, and analytics BI.
+                </p>
               </div>
-              <h3 className="font-display text-2xl font-semibold text-canvas mb-3">
-                Creative Strategy, Social Media, Content, Branding &amp; Lead Generation
-              </h3>
-              <p className="text-sm leading-relaxed text-canvas/75">
-                Attention and brand trust drive business velocity. We lead with strong visual
-                identities, high-retention short-form video, active social ecosystems, targeted
-                Meta &amp; Google advertising, and disciplined conversion pathways.
-              </p>
-            </div>
-
-            <div className="md:col-span-4 border border-canvas/20 p-7 sm:p-9">
-              <div className="flex items-center justify-between font-mono text-xs uppercase tracking-[0.14em] mb-4">
-                <span className="text-digital-blue">20–30% Tech Edge</span>
-              </div>
-              <h3 className="font-display text-xl font-semibold text-canvas mb-3">
-                Web, Software, AI &amp; Analytics
-              </h3>
-              <p className="text-sm leading-relaxed text-canvas/70">
-                Fast SEO-architected websites, pragmatic business portals, workflow automations,
-                and trustworthy dashboards that turn creative demand into scalable systems.
-              </p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Core Values */}
-      <section className="surface-paper py-20 sm:py-28 hairline-b">
+      <section className="surface-paper py-20 sm:py-24 hairline-b">
         <div className="vayu-container">
           <SectionHeader
             index="03 · Principles"
@@ -171,11 +172,13 @@ export default function AboutPage() {
             title="How We Think, Design, and Deliver."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-hairline">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {CORE_VALUES.map((val) => (
-              <div key={val.index} className="border-r border-b border-hairline bg-canvas p-8 sm:p-10">
-                <span className="font-mono text-xs text-vayu-teal block mb-4">{val.index}</span>
-                <h3 className="font-display text-2xl font-semibold text-navy mb-3">{val.title}</h3>
+              <div key={val.index} className="alpine-card p-8">
+                <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-vayu-teal/12 font-mono text-xs font-semibold text-vayu-teal mb-4">
+                  {val.index}
+                </span>
+                <h3 className="font-display text-2xl font-bold text-navy mb-2.5">{val.title}</h3>
                 <p className="text-sm sm:text-[15px] leading-relaxed text-muted">
                   {val.description}
                 </p>
@@ -186,43 +189,40 @@ export default function AboutPage() {
       </section>
 
       {/* Leadership & Team Placeholder Grid (Zero Fabrication) */}
-      <section className="bg-canvas py-20 sm:py-28 hairline-b">
+      <section className="bg-canvas py-20 sm:py-24 hairline-b">
         <div className="vayu-container">
           <SectionHeader
-            index="04 · Studio Roster"
+            index="04 · Team"
             eyebrow="Leadership & Practice Leads"
             title="Multidisciplinary Craftspeople Under One Roof."
             description="Official team portraits and biographies will be published here once finalized. No fabricated names or stock avatars are displayed."
             action={
               <Link
                 to="/careers"
-                className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-navy border-b border-navy/40 pb-1 hover:border-navy"
+                className="inline-flex items-center gap-2 rounded-full border border-navy/25 bg-white px-5 py-2.5 text-sm font-semibold text-navy hover:border-vayu-teal hover:text-vayu-teal transition-colors"
               >
                 Join Our Team
-                <ArrowUpRight className="h-3.5 w-3.5" />
+                <ArrowUpRight className="h-4 w-4" />
               </Link>
             }
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-hairline">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {TEAM_PLACEHOLDERS.map((slot) => (
-              <div
-                key={slot.index}
-                className="border-r border-b border-hairline p-7 flex flex-col justify-between bg-canvas"
-              >
+              <div key={slot.index} className="alpine-card p-6 flex flex-col justify-between">
                 <div>
-                  <div className="aspect-[4/3] border border-dashed border-navy/25 bg-canvas-alt/70 mb-6 flex flex-col items-center justify-center p-4 text-center">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+                  <div className="aspect-[4/3] rounded-xl border border-dashed border-vayu-teal/35 bg-canvas-alt/70 mb-5 flex flex-col items-center justify-center p-4 text-center">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">
                       Portrait Slot · {slot.index}
                     </span>
-                    <span className="font-mono text-[10px] text-vayu-teal mt-1">
+                    <span className="text-xs font-medium text-vayu-teal mt-1">
                       [Official Team Photo Pending]
                     </span>
                   </div>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-vayu-teal mb-2">
+                  <span className="inline-block rounded-full bg-vayu-teal/12 px-2.5 py-0.5 text-[11px] font-semibold text-vayu-teal mb-2">
                     {slot.department}
-                  </p>
-                  <h3 className="font-display text-lg font-semibold text-navy mb-2">
+                  </span>
+                  <h3 className="font-display text-base font-bold text-navy mb-2">
                     {slot.roleTitle}
                   </h3>
                   <p className="text-xs sm:text-sm leading-relaxed text-muted">{slot.focus}</p>
@@ -234,16 +234,16 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="surface-paper py-20">
+      <section className="surface-paper py-16 sm:py-20">
         <div className="vayu-container flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
           <div>
-            <h2 className="display-section text-navy">Want to Build With VAYU?</h2>
-            <p className="mt-3 text-base text-muted max-w-xl">
-              Explore our client services or share your project goals with our team in Kathmandu.
+            <h2 className="display-section text-navy">Want to Climb With VAYU?</h2>
+            <p className="mt-2 text-base text-muted max-w-xl">
+              Explore our client services or share your goals with our studio in Kathmandu.
             </p>
           </div>
           <div className="flex flex-wrap gap-4">
-            <MagneticButton to="/contact" variant="lime" className="font-semibold">
+            <MagneticButton to="/contact" variant="lime" className="font-bold">
               Start a Conversation
               <ArrowUpRight className="h-4 w-4" />
             </MagneticButton>

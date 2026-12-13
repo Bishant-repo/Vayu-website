@@ -85,14 +85,24 @@ export default function ServiceDetailPage({ explicitSlug }: ServiceDetailPagePro
       />
 
       {/* Service Hero */}
-      <section className="surface-navy text-canvas pt-12 sm:pt-16 pb-16 sm:pb-24 hairline-dark-b">
-        <div className="vayu-container">
+      <section className="relative overflow-hidden bg-navy text-canvas pt-12 sm:pt-16 pb-16 sm:pb-24">
+        <img
+          src="/images/everest-summit-cta.svg"
+          alt="Mount Everest horizon backdrop for VAYU service capability"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B1622]/92 via-[#0E1A24]/78 to-[#0E1A24]/50"
+        />
+        <div className="relative z-10 vayu-container">
           <Breadcrumbs items={breadcrumbs} dark />
 
-          <div className="flex flex-wrap items-center gap-3 mb-5 font-mono text-xs uppercase tracking-[0.16em]">
-            <span className="text-lime">Service {service.index} / 10</span>
-            <span className="text-canvas/35">·</span>
-            <span className="text-canvas/75">{service.tierLabel}</span>
+          <div className="flex flex-wrap items-center gap-2.5 mb-5">
+            <span className="rounded-full bg-canvas/10 border border-canvas/20 px-3 py-1 font-mono text-xs text-lime">
+              Service {service.index} / 10
+            </span>
+            <span className="text-xs font-semibold text-summit-gold">{service.tierLabel}</span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
@@ -100,13 +110,13 @@ export default function ServiceDetailPage({ explicitSlug }: ServiceDetailPagePro
               <h1 className="display-page text-canvas">{service.h1}</h1>
             </div>
             <div className="lg:col-span-4 space-y-6">
-              <p className="text-base leading-relaxed text-canvas/78">{service.tagline}</p>
+              <p className="text-base leading-relaxed text-canvas/82">{service.tagline}</p>
               <div className="flex flex-wrap gap-3">
                 <MagneticButton
                   id={`service-hero-cta-${service.slug}`}
                   to={`/get-a-quote?service=${service.slug}`}
                   variant="lime"
-                  className="font-semibold"
+                  className="font-bold"
                 >
                   Request a Proposal
                   <ArrowUpRight className="h-4 w-4" />

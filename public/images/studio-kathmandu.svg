@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="winSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E4B5A" />
+      <stop offset="55%" stop-color="#76A9B0" />
+      <stop offset="100%" stop-color="#F7DFB9" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F4F6F5" />
+      <stop offset="100%" stop-color="#E3E9EB" />
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7B287" />
+      <stop offset="100%" stop-color="#BC9163" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Wall -->
+  <rect width="1200" height="800" fill="url(#wall)" />
+
+  <!-- Architectural Panoramic Window framing Himalayan Peaks -->
+  <rect x="80" y="70" width="1040" height="430" rx="18" fill="url(#winSky)" />
+  <path d="M80 410 L240 275 L370 345 L560 195 L720 315 L885 215 L1045 335 L1120 295 L1120 500 L80 500 Z" fill="#173847" opacity="0.88" />
+  <path d="M560 195 L635 280 L710 345 L595 322 L545 258 Z" fill="#FFF2D6" opacity="0.8" />
+  <path d="M885 215 L965 295 L1035 350 L918 325 L872 268 Z" fill="#FBE4BA" opacity="0.72" />
+  <!-- Window Mullions -->
+  <rect x="80" y="70" width="1040" height="430" rx="18" stroke="#10212E" stroke-width="10" />
+  <line x1="426" y1="70" x2="426" y2="500" stroke="#10212E" stroke-width="6" />
+  <line x1="774" y1="70" x2="774" y2="500" stroke="#10212E" stroke-width="6" />
+
+  <!-- Sunlight Beam across Studio -->
+  <polygon points="426,500 1120,500 1200,800 220,800" fill="#F9DCA8" opacity="0.16" />
+
+  <!-- Studio Oak Table -->
+  <rect x="110" y="560" width="980" height="36" rx="8" fill="url(#desk)" />
+  <rect x="160" y="596" width="24" height="204" fill="#182C3A" />
+  <rect x="1016" y="596" width="24" height="204" fill="#182C3A" />
+
+  <!-- Sleek Display Monitor showing Brand System -->
+  <rect x="330" y="375" width="320" height="170" rx="12" fill="#0F1F2C" stroke="#284659" stroke-width="4" />
+  <rect x="472" y="545" width="36" height="15" fill="#2A4050" />
+  <rect x="358" y="405" width="120" height="14" rx="4" fill="#D9F36A" />
+  <rect x="358" y="432" width="190" height="8" rx="4" fill="#F4F6F5" opacity="0.5" />
+  <rect x="358" y="450" width="155" height="8" rx="4" fill="#F4F6F5" opacity="0.3" />
+  <circle cx="585" cy="455" r="36" stroke="#267B73" stroke-width="8" />
+  <path d="M585 419 A36 36 0 0 1 618 470" stroke="#D9F36A" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Brand Color Swatch Cards on Desk -->
+  <g transform="translate(710, 495)">
+    <rect x="0" y="10" width="58" height="55" rx="8" fill="#101820" />
+    <rect x="68" y="10" width="58" height="55" rx="8" fill="#267B73" />
+    <rect x="136" y="10" width="58" height="55" rx="8" fill="#D9F36A" />
+    <rect x="204" y="10" width="58" height="55" rx="8" fill="#E6A94B" />
+  </g>
+
+  <!-- Cinema Camera Silhouette on Left -->
+  <g transform="translate(155, 465)">
+    <rect x="20" y="25" width="96" height="62" rx="10" fill="#152634" />
+    <rect x="114" y="38" width="34" height="36" rx="4" fill="#223B4D" />
+    <circle cx="148" cy="56" r="14" fill="#267B73" />
+    <rect x="44" y="10" width="46" height="15" rx="4" fill="#267B73" />
+    <circle cx="48" cy="44" r="5" fill="#D9F36A" />
+  </g>
+</svg>

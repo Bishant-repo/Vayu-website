@@ -9,8 +9,28 @@ const CURRENT_YEAR = new Date().getFullYear();
 
 export function Footer() {
   return (
-    <footer className="surface-navy text-canvas hairline-dark-t">
-      <div className="vayu-container py-16 lg:py-20">
+    <footer className="relative surface-navy text-canvas">
+      {/* Subtle Himalayan Ridge Silhouette Top Transition */}
+      <div className="w-full overflow-hidden leading-none bg-canvas" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 72"
+          fill="none"
+          preserveAspectRatio="none"
+          className="block w-full h-10 sm:h-14"
+        >
+          <path
+            d="M0 72 L180 34 L340 52 L540 16 L710 46 L920 8 L1130 42 L1310 22 L1440 44 L1440 72 Z"
+            fill="#0E1A24"
+          />
+          <path
+            d="M540 16 L600 32 L525 36 Z M920 8 L990 28 L905 32 Z"
+            fill="#267B73"
+            fillOpacity="0.45"
+          />
+        </svg>
+      </div>
+
+      <div className="vayu-container py-14 lg:py-20">
         {/* Top Row: Official Full Logo Lockup + Company Intro + Quick Actions */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-14 hairline-dark-b">
           <div className="lg:col-span-5 space-y-6">

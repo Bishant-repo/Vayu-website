@@ -37,20 +37,29 @@ export default function ServicesHubPage() {
         schemas={schemas}
       />
 
-      <section className="surface-navy text-canvas pt-12 sm:pt-16 pb-16 sm:pb-24 hairline-dark-b">
-        <div className="vayu-container">
+      <section className="relative overflow-hidden bg-navy text-canvas pt-12 sm:pt-16 pb-16 sm:pb-24">
+        <img
+          src="/images/everest-summit-cta.svg"
+          alt="Himalayan peaks horizon for VAYU Technology Labs services"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-45"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#0B1622]/90 via-[#0E1A24]/75 to-[#0E1A24]/45"
+        />
+        <div className="relative z-10 vayu-container">
           <Breadcrumbs items={breadcrumbs} dark />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
             <div className="lg:col-span-8">
-              <p className="font-mono text-xs uppercase tracking-[0.16em] text-lime mb-4">
+              <span className="inline-block rounded-full bg-canvas/10 border border-canvas/20 px-3.5 py-1 text-xs font-semibold text-lime mb-4">
                 Client Services Architecture
-              </p>
+              </span>
               <h1 className="display-page text-canvas">
                 Ten Capabilities. One Connected Digital Growth System.
               </h1>
             </div>
             <div className="lg:col-span-4">
-              <p className="text-base leading-relaxed text-canvas/75">
+              <p className="text-base leading-relaxed text-canvas/80">
                 Structured around our 70/30 creative-and-technology philosophy: five frontline
                 creative &amp; growth disciplines backed by five modern engineering &amp; AI
                 capabilities.

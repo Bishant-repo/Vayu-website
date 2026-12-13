@@ -53,12 +53,14 @@ export function Header() {
   }, []);
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
-    `text-sm transition-colors py-1 ${
-      isActive ? 'text-navy font-medium border-b border-navy' : 'text-navy/75 hover:text-navy'
+    `rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
+      isActive
+        ? 'bg-vayu-teal/12 text-vayu-teal font-semibold'
+        : 'text-navy/80 hover:text-navy hover:bg-canvas-alt/80'
     }`;
 
   return (
-    <header className="sticky top-0 z-50 bg-canvas/95 backdrop-blur-sm hairline-b">
+    <header className="sticky top-0 z-50 bg-canvas/95 backdrop-blur-md hairline-b">
       <div className="vayu-container">
         <div className="flex h-[76px] items-center justify-between gap-6">
           <Link
@@ -71,7 +73,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-7">
+          <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-1.5">
             <NavLink to="/" end className={navLinkClass}>
               Home
             </NavLink>
@@ -87,10 +89,10 @@ export function Header() {
                 aria-expanded={servicesOpen}
                 aria-haspopup="true"
                 onClick={() => setServicesOpen((prev) => !prev)}
-                className={`inline-flex items-center gap-1.5 text-sm py-1 cursor-pointer transition-colors ${
+                className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-medium cursor-pointer transition-colors ${
                   location.pathname.startsWith('/services')
-                    ? 'text-navy font-medium border-b border-navy'
-                    : 'text-navy/75 hover:text-navy'
+                    ? 'bg-vayu-teal/12 text-vayu-teal font-semibold'
+                    : 'text-navy/80 hover:text-navy hover:bg-canvas-alt/80'
                 }`}
               >
                 Services
@@ -108,14 +110,14 @@ export function Header() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: 6 }}
                     transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-                    className="absolute left-1/2 -translate-x-1/2 top-[calc(100%+18px)] w-[720px] bg-canvas border border-navy/20 shadow-[0_24px_60px_-20px_rgba(16,24,32,0.22)]"
+                    className="absolute left-1/2 -translate-x-1/2 top-[calc(100%+14px)] w-[730px] rounded-2xl overflow-hidden bg-white border border-hairline shadow-[0_24px_60px_-18px_rgba(14,26,36,0.22)]"
                   >
                     <div className="grid grid-cols-12">
                       {/* 70% Primary Creative & Growth */}
                       <div className="col-span-7 p-6 border-r border-hairline">
                         <div className="flex items-center justify-between mb-4 pb-2 hairline-b">
-                          <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-vayu-teal font-medium">
-                            01–05 · Primary Creative & Growth
+                          <span className="text-xs font-semibold text-vayu-teal">
+                            01–05 · Primary Creative &amp; Growth
                           </span>
                         </div>
                         <ul className="space-y-1">
@@ -123,13 +125,13 @@ export function Header() {
                             <li key={service.slug}>
                               <Link
                                 to={`/services/${service.slug}`}
-                                className="group flex items-center justify-between px-2.5 py-2 hover:bg-canvas-alt transition-colors"
+                                className="group flex items-center justify-between rounded-xl px-3 py-2.5 hover:bg-canvas-alt/80 transition-colors"
                               >
                                 <span className="flex items-center gap-3">
                                   <span className="font-mono text-[11px] text-vayu-teal">
                                     {service.index}
                                   </span>
-                                  <span className="text-sm font-medium text-navy">
+                                  <span className="text-sm font-semibold text-navy">
                                     {service.title}
                                   </span>
                                 </span>
@@ -141,11 +143,11 @@ export function Header() {
                       </div>
 
                       {/* 30% Technology & AI Capabilities */}
-                      <div className="col-span-5 p-6 bg-canvas-alt/55 flex flex-col justify-between">
+                      <div className="col-span-5 p-6 bg-canvas/70 flex flex-col justify-between">
                         <div>
                           <div className="mb-4 pb-2 hairline-b">
-                            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-digital-blue">
-                              06–10 · Technology & AI
+                            <span className="text-xs font-semibold text-digital-blue">
+                              06–10 · Technology &amp; AI
                             </span>
                           </div>
                           <ul className="space-y-1">
@@ -153,9 +155,9 @@ export function Header() {
                               <li key={service.slug}>
                                 <Link
                                   to={`/services/${service.slug}`}
-                                  className="group flex items-center justify-between px-2 py-1.5 hover:bg-canvas transition-colors"
+                                  className="group flex items-center justify-between rounded-xl px-2.5 py-2 hover:bg-white transition-colors"
                                 >
-                                  <span className="text-[13px] text-navy/85 group-hover:text-navy">
+                                  <span className="text-[13px] font-medium text-navy/85 group-hover:text-navy">
                                     {service.title}
                                   </span>
                                   <ArrowUpRight className="h-3 w-3 text-muted opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -167,7 +169,7 @@ export function Header() {
 
                         <Link
                           to="/services"
-                          className="mt-5 pt-3 hairline-t flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.14em] text-navy hover:text-vayu-teal transition-colors"
+                          className="mt-5 pt-3 hairline-t flex items-center justify-between text-xs font-semibold text-navy hover:text-vayu-teal transition-colors"
                         >
                           View All 10 Services
                           <ArrowUpRight className="h-3.5 w-3.5" />

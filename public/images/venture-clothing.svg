@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEFE9" />
+      <stop offset="100%" stop-color="#D7E2E0" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#cbg)" />
+  <!-- Subtle Topographic Elevation Background Lines -->
+  <g stroke="#267B73" stroke-opacity="0.18" stroke-width="2">
+    <path d="M-20 480 Q240 410 480 460 T980 420" />
+    <path d="M-20 535 Q260 465 500 515 T980 485" />
+    <path d="M-20 165 Q240 120 510 175 T980 135" />
+  </g>
+  <!-- Minimalist Architectural Heavyweight Tee Silhouette -->
+  <g transform="translate(275, 85)">
+    <path d="M135 28 C165 58, 245 58, 275 28 L355 68 L410 168 L335 205 L308 158 L308 455 L102 455 L102 158 L75 205 L0 168 L55 68 Z" fill="#101D28" />
+    <!-- Subtle Himalayan Ridge Stitch Graphic on Chest -->
+    <path d="M150 208 L185 168 L212 192 L244 150 L276 208" stroke="#D9F36A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="150" y1="226" x2="276" y2="226" stroke="#267B73" stroke-width="3" />
+    <!-- Woven Neck Tag -->
+    <rect x="186" y="64" width="38" height="14" rx="3" fill="#267B73" />
+  </g>
+</svg>

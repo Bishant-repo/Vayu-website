@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="twilight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A1622" />
+      <stop offset="55%" stop-color="#17384A" />
+      <stop offset="100%" stop-color="#D99B52" stop-opacity="0.6" />
+    </linearGradient>
+    <filter id="cloudBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+  </defs>
+  <rect width="1600" height="720" fill="url(#twilight)" />
+  <path d="M0 540 L260 365 L490 455 L815 190 L1085 375 L1340 280 L1600 430 L1600 720 L0 720 Z" fill="#0D202F" />
+  <path d="M815 190 L965 320 L1115 445 L915 412 L802 295 Z" fill="#F8D9A2" opacity="0.72" />
+  <path d="M1340 280 L1460 380 L1600 470 L1410 432 L1328 345 Z" fill="#F2C887" opacity="0.45" />
+  <g filter="url(#cloudBlur)" opacity="0.48">
+    <ellipse cx="320" cy="590" rx="420" ry="68" fill="#82B3BC" />
+    <ellipse cx="940" cy="615" rx="510" ry="72" fill="#E8C79B" />
+    <ellipse cx="1420" cy="600" rx="340" ry="62" fill="#5D929E" />
+  </g>
+</svg>

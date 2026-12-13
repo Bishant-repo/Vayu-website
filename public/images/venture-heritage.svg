@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#173042" />
+      <stop offset="60%" stop-color="#356873" />
+      <stop offset="100%" stop-color="#F2C887" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#hsky)" />
+  <!-- Himalayan Horizon behind Kathmandu Valley -->
+  <path d="M0 375 L180 275 L340 330 L525 225 L695 315 L850 245 L960 295 L960 640 L0 640 Z" fill="#1D404F" opacity="0.6" />
+  <!-- Topographic Map Contour Lines -->
+  <g stroke="#FFF4DC" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M40 560 Q280 510 510 555 T920 520" />
+    <path d="M40 595 Q300 545 540 585 T920 560" />
+  </g>
+  <!-- Iconic Multi-Tiered Nepali Pagoda Temple Silhouette -->
+  <g fill="#12212E">
+    <!-- Stepped Brick Plinth -->
+    <rect x="280" y="505" width="400" height="32" rx="4" />
+    <rect x="315" y="475" width="330" height="30" rx="4" />
+    <!-- Lower Shrine -->
+    <rect x="372" y="388" width="216" height="87" />
+    <!-- Tier 1 Roof -->
+    <polygon points="310,392 650,392 595,342 365,342" fill="#8C392B" />
+    <!-- Middle Core -->
+    <rect x="405" y="295" width="150" height="47" />
+    <!-- Tier 2 Roof -->
+    <polygon points="350,298 610,298 562,254 398,254" fill="#A64432" />
+    <!-- Top Spire & Gajur -->
+    <rect x="434" y="220" width="92" height="34" />
+    <polygon points="396,222 564,222 480,165" fill="#C4533B" />
+    <rect x="475" y="132" width="10" height="36" fill="#E6A94B" />
+    <circle cx="480" cy="128" r="9" fill="#F8D88A" />
+  </g>
+  <!-- Map Discovery Pin Markers -->
+  <g>
+    <circle cx="220" cy="435" r="14" fill="#D9F36A" />
+    <circle cx="220" cy="435" r="6" fill="#12212E" />
+    <circle cx="745" cy="410" r="14" fill="#D9F36A" />
+    <circle cx="745" cy="410" r="6" fill="#12212E" />
+  </g>
+</svg>

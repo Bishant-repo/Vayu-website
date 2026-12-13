@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1E2B" />
+      <stop offset="65%" stop-color="#1E4658" />
+      <stop offset="100%" stop-color="#366E78" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#sbg)" />
+  <!-- Snow-Capped Mountain Highway Backdrop -->
+  <path d="M0 390 L210 235 L380 325 L590 165 L780 295 L960 215 L960 640 L0 640 Z" fill="#132A38" />
+  <path d="M590 165 L670 250 L740 305 L625 275 L578 220 Z" fill="#F6F8F7" opacity="0.82" />
+  <!-- Winding Alpine Highway -->
+  <path d="M0 545 C240 495, 450 565, 960 470 L960 640 L0 640 Z" fill="#0A141E" />
+  <path d="M30 572 C260 532, 470 582, 930 508" stroke="#D9F36A" stroke-width="3" stroke-dasharray="18 16" opacity="0.7" />
+  <!-- Sleek Modern Electric SUV Silhouette -->
+  <g transform="translate(260, 358)">
+    <path d="M46 115 L88 55 C106 34, 134 26, 175 26 L300 26 C334 26, 362 42, 386 68 L434 78 C452 82, 464 96, 464 115 L464 142 L26 142 L26 124 C26 118, 34 115, 46 115 Z" fill="#F4F6F5" />
+    <path d="M114 58 L168 42 L286 42 L338 72 L106 72 Z" fill="#142B3B" />
+    <rect x="434" y="96" width="26" height="9" rx="4" fill="#D9F36A" />
+    <circle cx="118" cy="144" r="36" fill="#0E1A24" stroke="#267B73" stroke-width="6" />
+    <circle cx="118" cy="144" r="14" fill="#D9F36A" />
+    <circle cx="372" cy="144" r="36" fill="#0E1A24" stroke="#267B73" stroke-width="6" />
+    <circle cx="372" cy="144" r="14" fill="#D9F36A" />
+  </g>
+  <!-- EV Charge Pulse Ring -->
+  <path d="M775 180 L748 232 H780 L756 282" stroke="#D9F36A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

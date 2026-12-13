@@ -11,7 +11,7 @@ export function LogoMark({ variant = 'header', className = '' }: LogoMarkProps) 
   if (variant === 'full-card') {
     return (
       <div
-        className={`inline-flex flex-col items-center justify-center bg-[#F8F7F3] border border-navy/15 px-6 pt-5 pb-4 ${className}`}
+        className={`inline-flex flex-col items-center justify-center rounded-2xl bg-[#F8F7F3] border border-canvas/20 px-6 pt-5 pb-4 shadow-md ${className}`}
       >
         <img
           src="/brand/vayu-logo-full.png"

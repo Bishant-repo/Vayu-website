@@ -242,11 +242,11 @@ export function InquiryForm({
       )}
 
       {/* Contact identity fields */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         <div>
           <label
             htmlFor={`${formId}-name`}
-            className="block font-mono text-[11px] uppercase tracking-[0.14em] text-navy mb-2"
+            className="block text-xs font-semibold text-navy mb-2"
           >
             Full Name *
           </label>
@@ -260,7 +260,7 @@ export function InquiryForm({
               setForm((prev) => ({ ...prev, fullName: e.target.value }));
               if (errors.fullName) setErrors((prev) => ({ ...prev, fullName: undefined }));
             }}
-            className={`w-full bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-navy focus:outline-none transition-colors ${
+            className={`w-full rounded-xl bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-vayu-teal focus:bg-white focus:outline-none transition-colors ${
               errors.fullName ? 'border-red-600' : 'border-hairline'
             }`}
           />
@@ -270,7 +270,7 @@ export function InquiryForm({
         <div>
           <label
             htmlFor={`${formId}-email`}
-            className="block font-mono text-[11px] uppercase tracking-[0.14em] text-navy mb-2"
+            className="block text-xs font-semibold text-navy mb-2"
           >
             Email Address *
           </label>
@@ -284,7 +284,7 @@ export function InquiryForm({
               setForm((prev) => ({ ...prev, email: e.target.value }));
               if (errors.email) setErrors((prev) => ({ ...prev, email: undefined }));
             }}
-            className={`w-full bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-navy focus:outline-none transition-colors ${
+            className={`w-full rounded-xl bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-vayu-teal focus:bg-white focus:outline-none transition-colors ${
               errors.email ? 'border-red-600' : 'border-hairline'
             }`}
           />
@@ -294,7 +294,7 @@ export function InquiryForm({
         <div>
           <label
             htmlFor={`${formId}-phone`}
-            className="block font-mono text-[11px] uppercase tracking-[0.14em] text-navy mb-2"
+            className="block text-xs font-semibold text-navy mb-2"
           >
             Phone / WhatsApp *
           </label>
@@ -308,7 +308,7 @@ export function InquiryForm({
               setForm((prev) => ({ ...prev, phone: e.target.value }));
               if (errors.phone) setErrors((prev) => ({ ...prev, phone: undefined }));
             }}
-            className={`w-full bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-navy focus:outline-none transition-colors ${
+            className={`w-full rounded-xl bg-canvas border px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-vayu-teal focus:bg-white focus:outline-none transition-colors ${
               errors.phone ? 'border-red-600' : 'border-hairline'
             }`}
           />
@@ -318,7 +318,7 @@ export function InquiryForm({
         <div>
           <label
             htmlFor={`${formId}-company`}
-            className="block font-mono text-[11px] uppercase tracking-[0.14em] text-navy mb-2"
+            className="block text-xs font-semibold text-navy mb-2"
           >
             Company / Brand Name
           </label>
@@ -328,7 +328,7 @@ export function InquiryForm({
             placeholder="Optional — business or organization"
             value={form.companyName}
             onChange={(e) => setForm((prev) => ({ ...prev, companyName: e.target.value }))}
-            className="w-full bg-canvas border border-hairline px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-navy focus:outline-none transition-colors"
+            className="w-full rounded-xl bg-canvas border border-hairline px-4 py-3 text-sm text-navy placeholder:text-muted/60 focus:border-vayu-teal focus:bg-white focus:outline-none transition-colors"
           />
         </div>
       </div>

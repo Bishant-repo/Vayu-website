@@ -53,6 +53,8 @@ export const INSIGHTS: InsightArticle[] = [
       },
     ],
     relatedServiceSlugs: ['digital-marketing', 'branding-creative-design', 'website-development'],
+    image: '/images/studio-kathmandu.svg',
+    imageAlt: 'Kathmandu creative studio overlooking the Himalayas illustrating compounding digital presence',
   },
   {
     slug: 'short-form-video-and-social-media-architecture-kathmandu',
@@ -106,6 +108,8 @@ export const INSIGHTS: InsightArticle[] = [
       },
     ],
     relatedServiceSlugs: ['social-media-management', 'content-creation', 'lead-generation'],
+    image: '/images/creative-content.svg',
+    imageAlt: 'Short-form video and Reels creative production framework illustration',
   },
   {
     slug: 'practical-ai-workflow-automation-for-nepali-businesses',
@@ -159,6 +163,8 @@ export const INSIGHTS: InsightArticle[] = [
       },
     ],
     relatedServiceSlugs: ['ai-automation', 'data-analytics-bi', 'technology-consulting'],
+    image: '/images/digital-growth.svg',
+    imageAlt: 'Practical AI workflow automation and alpine growth trajectory visual',
   },
 ];
 

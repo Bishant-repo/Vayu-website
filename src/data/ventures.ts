@@ -20,6 +20,8 @@ export const VENTURES: VentureItem[] = [
     ],
     audience: 'Digitally native audiences across Nepal and the global Nepali diaspora.',
     markKey: 'media',
+    image: '/images/venture-media.svg',
+    imageAlt: 'VAYU Media Network digital broadcast soundwaves above Himalayan ridges',
   },
   {
     id: 'nepal-on-a-plate',
@@ -40,6 +42,8 @@ export const VENTURES: VentureItem[] = [
     ],
     audience: 'Food enthusiasts, local diners, culinary creators, and cultural travelers exploring Nepal.',
     markKey: 'plate',
+    image: '/images/venture-plate.svg',
+    imageAlt: 'Nepal on a Plate traditional Nepali culinary thali and momo editorial illustration',
   },
   {
     id: 'nepali-heritage',
@@ -61,6 +65,8 @@ export const VENTURES: VentureItem[] = [
     ],
     audience: 'Students, researchers, heritage enthusiasts, domestic explorers, and international visitors.',
     markKey: 'heritage',
+    image: '/images/venture-heritage.svg',
+    imageAlt: 'Nepali Heritage Kathmandu Valley pagoda architecture against Himalayan mist',
   },
   {
     id: 'nepali-sawari',
@@ -81,6 +87,8 @@ export const VENTURES: VentureItem[] = [
     ],
     audience: 'Prospective EV and vehicle buyers, commuters, and automotive enthusiasts across Nepal.',
     markKey: 'sawari',
+    image: '/images/venture-sawari.svg',
+    imageAlt: 'Nepali Sawari electric SUV traveling along a scenic Himalayan mountain highway',
   },
   {
     id: 'vayu-clothing',
@@ -101,5 +109,7 @@ export const VENTURES: VentureItem[] = [
     ],
     audience: 'Design-conscious youth, creatives, builders, and fans of contemporary minimalist streetwear.',
     markKey: 'clothing',
+    image: '/images/venture-clothing.svg',
+    imageAlt: 'VAYU Clothing minimalist alpine graphic apparel concept',
   },
 ];

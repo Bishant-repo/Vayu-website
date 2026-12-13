@@ -55,14 +55,14 @@ export default function ContactPage() {
       </section>
 
       <section className="bg-canvas py-16 sm:py-24">
-        <div className="vayu-container grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div className="vayu-container grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Interactive Form */}
-          <div className="lg:col-span-7 border border-hairline bg-canvas p-6 sm:p-10">
+          <div className="lg:col-span-7 alpine-card p-6 sm:p-10">
             <div className="pb-6 mb-8 hairline-b">
-              <p className="font-mono text-xs uppercase tracking-[0.16em] text-vayu-teal mb-2">
+              <span className="inline-block rounded-full bg-vayu-teal/12 text-vayu-teal text-xs font-semibold px-3 py-1 mb-3">
                 Project Inquiry
-              </p>
-              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-navy">
+              </span>
+              <h2 className="font-display text-2xl sm:text-3xl font-bold text-navy">
                 Tell Us About Your Project
               </h2>
             </div>
@@ -75,7 +75,7 @@ export default function ContactPage() {
 
           {/* Direct Contact Info Panel (Honest Placeholders) */}
           <aside className="lg:col-span-5 space-y-6">
-            <div className="surface-navy text-canvas p-8 sm:p-10">
+            <div className="rounded-3xl surface-navy text-canvas p-8 sm:p-10 shadow-xl">
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-lime mb-3">
                 Direct Channels
               </p>
