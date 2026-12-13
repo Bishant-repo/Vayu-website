@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #101820;
+  --color-navy-elevated: #17222D;
+  --color-canvas: #F4F5F2;
+  --color-canvas-alt: #ECEEE9;
+  --color-lime: #D9F36A;
+  --color-lime-hover: #CBE852;
+  --color-digital-blue: #547B9B;
+  --color-vayu-teal: #2F7E77;
+  --color-muted: #6B7280;
+  --color-hairline: #D1D5DB;
+  --color-hairline-dark: rgba(244, 245, 242, 0.14);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-navy);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-digital-blue);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-lime);
+    color: var(--color-navy);
+  }
+}
+
+/* Editorial Display Scaling */
+.display-hero {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 6.8vw, 6.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+.display-page {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 5.2vw, 4.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.display-section {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.6vw, 3.25rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+/* Architectural Container */
+.vayu-container {
+  width: 100%;
+  max-width: 1380px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 3.5rem);
+}
+
+/* Hairline Dividers */
+.hairline-t {
+  border-top: 1px solid var(--color-hairline);
+}
+.hairline-b {
+  border-bottom: 1px solid var(--color-hairline);
+}
+.hairline-dark-t {
+  border-top: 1px solid var(--color-hairline-dark);
+}
+.hairline-dark-b {
+  border-bottom: 1px solid var(--color-hairline-dark);
+}
+
+/* Subtle architectural surface grain (no flat textureless blocks) */
+.surface-paper {
+  background-color: var(--color-canvas);
+  background-image: radial-gradient(rgba(16, 24, 32, 0.032) 0.75px, transparent 0.75px);
+  background-size: 24px 24px;
+}
+
+.surface-navy {
+  background-color: var(--color-navy);
+  background-image: radial-gradient(rgba(244, 245, 242, 0.035) 0.75px, transparent 0.75px);
+  background-size: 28px 28px;
+}
+
+/* Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
